@@ -17,7 +17,7 @@ Founder · [Oscar Tech](https://oscarte.iq) · Baghdad, Iraq 🇮🇶
 | PhD (in progress) | Computer Engineering | 2025 – |
 | M.Sc. | Information Technology Engineering | 2024 |
 
-**M.Sc. thesis:** *Aggression Detection in Social Network to Enhance Cyber Security using Hybrid LSTM*
+**M.Sc. thesis:** *Aggression Detection in Social Network to Enhance Cyber Security using Hybrid LSTM* · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17218419.svg)](https://doi.org/10.5281/zenodo.17218419)
 
 ### 📌 Current Work
 - Data-quality and duplicate-leakage analysis of the Cyber-Troll aggression dataset
