@@ -24,6 +24,17 @@ Founder · [Oscar Tech](https://oscarte.iq) · Baghdad, Iraq 🇮🇶
 - Building an Iraqi/Arabic-dialect aggression dataset
 - Survey on Arabic hate-speech detection
 
+### 🚀 Products I Built
+- **[Oscar Plus](https://oscariq.com/)** — Cloud SaaS for sales, invoicing, inventory and customer accounts (multi-tenant, Arabic-first, web + Android)
+- **[Bahith](https://bahith.si/)** — AI-powered Arabic academic writing assistant (research planning, structure, drafting support, references)
+- **[NitaqiQ](https://nitaqiq.com/)** — Iraqi domain-name marketplace with ownership verification and escrow
+- **[Durr](https://www.durr.app/)** — Mobile app (2025 –)
+- **Dollar Rate** & **Traffic Services** — Android apps published on Google Play (2017 – 2025)
+
+### 💼 Experience
+- **Founder & CEO, [Oscar Tech](https://oscarte.iq)** (2014 – present) — web, mobile and data solutions
+- **Technical writer & web developer, [IT-Ambition](https://www.it-ambition.iq/)** (2018 – present)
+
 ### 🌐 Academic Profiles
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=UspUY6sAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--2924--8469-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2924-8469)
