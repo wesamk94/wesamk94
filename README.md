@@ -22,14 +22,12 @@ Founder · [Oscar Tech](https://oscarte.iq) · Baghdad, Iraq 🇮🇶
 
 ### 📌 Current Work
 - Data-quality and duplicate-leakage analysis of the Cyber-Troll aggression dataset
-- Building an Iraqi/Arabic-dialect aggression dataset
-- Survey on Arabic hate-speech detection
 
 ### 🚀 Products I Built
 - **[Oscar Plus](https://oscariq.com/)** — Cloud SaaS for sales, invoicing, inventory and customer accounts (multi-tenant, Arabic-first, web + Android)
 - **[Bahith](https://bahith.si/)** — AI-powered Arabic academic writing assistant (research planning, structure, drafting support, references)
 - **[NitaqiQ](https://nitaqiq.com/)** — Iraqi domain-name marketplace with ownership verification and escrow
-- **[Durr](https://www.durr.app/)** — Mobile app (2025 –)
+- **[Durr](https://www.durr.app/)** — Islamic app: supplications, ziyarat, fatwas and sermons, curated manually from trusted sources (2025 –)
 - **[Dollar Rate](https://play.google.com/store/apps/details?id=com.oscartech.sardolaar)** & **[Traffic Services](https://play.google.com/store/apps/details?id=com.oscartech.khadmatmror2)** — Android apps published on Google Play (2017 – 2025)
 - **[Oscar Store](https://www.oscarstore.net/)** — Digital services store (2020 – present)
 
