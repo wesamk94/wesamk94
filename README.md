@@ -16,6 +16,7 @@ Founder · [Oscar Tech](https://oscarte.iq) · Baghdad, Iraq 🇮🇶
 |---|---|---|
 | PhD (in progress) | Computer Engineering | 2025 – |
 | M.Sc. | Information Technology Engineering | 2024 |
+| B.Sc. | Computer Engineering | 2016 |
 
 **M.Sc. thesis:** *Aggression Detection in Social Network to Enhance Cyber Security using Hybrid LSTM* · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17218419.svg)](https://doi.org/10.5281/zenodo.17218419)
 
@@ -29,7 +30,8 @@ Founder · [Oscar Tech](https://oscarte.iq) · Baghdad, Iraq 🇮🇶
 - **[Bahith](https://bahith.si/)** — AI-powered Arabic academic writing assistant (research planning, structure, drafting support, references)
 - **[NitaqiQ](https://nitaqiq.com/)** — Iraqi domain-name marketplace with ownership verification and escrow
 - **[Durr](https://www.durr.app/)** — Mobile app (2025 –)
-- **Dollar Rate** & **Traffic Services** — Android apps published on Google Play (2017 – 2025)
+- **[Dollar Rate](https://play.google.com/store/apps/details?id=com.oscartech.sardolaar)** & **[Traffic Services](https://play.google.com/store/apps/details?id=com.oscartech.khadmatmror2)** — Android apps published on Google Play (2017 – 2025)
+- **[Oscar Store](https://www.oscarstore.net/)** — Digital services store (2020 – present)
 
 ### 💼 Experience
 - **Founder & CEO, [Oscar Tech](https://oscarte.iq)** (2014 – present) — web, mobile and data solutions
@@ -42,4 +44,10 @@ Founder · [Oscar Tech](https://oscarte.iq) · Baghdad, Iraq 🇮🇶
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wesamkareem)
 
 ### 🛠️ Tools
-Python · TensorFlow / Keras · PyTorch · scikit-learn · Hugging Face Transformers · Pandas
+**AI / Data:** Python · TensorFlow / Keras · PyTorch · scikit-learn · Hugging Face Transformers · Pandas · Power BI<br>
+**Web:** PHP · JavaScript · HTML · CSS<br>
+**Mobile & Desktop:** Android (Java) · Flutter (Dart) · Access + VBA<br>
+**Databases:** MySQL · SQLite
+
+### 🌍 Languages
+Arabic (native) · English (advanced) · Persian (intermediate)
